@@ -1,7 +1,7 @@
 # dsh-project-memory
 
 [![npm version](https://img.shields.io/npm/v/dsh-project-memory.svg?color=blue)](https://www.npmjs.com/package/dsh-project-memory)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![DSH Compatibility](https://img.shields.io/badge/DSH-%3E%3D0.1.0--rc.6-4B32C3.svg)](https://github.com/deepseek-ai)
 [![Test](https://img.shields.io/badge/test-node%20--test-brightgreen.svg)](#开发与测试)
 
@@ -232,4 +232,4 @@ node --test test/*.test.mjs
 
 ## 许可证
 
-本项目基于 [MIT 协议](LICENSE) 开源。
+本项目采用 [MITNC-1.0 许可](LICENSE)。MITNC-1.0 是自定义的 source-available 许可，不属于 OSI 认可的开源许可证；它仅授权本仓库权利人有权许可的内容，第三方及上游材料仍适用其各自条款。
